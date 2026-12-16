@@ -1,6 +1,12 @@
 package mx.tecnm.culiacan;
 
-import java.util.*;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.LinkedHashSet;
+import java.util.Set;
+import java.util.ArrayList;
+import java.util.List;
+
 
 /**
  * Implementación genérica de conjuntos finitos mediante LinkedHashSet.
