@@ -7,7 +7,6 @@ import java.util.Set;
 import java.util.ArrayList;
 import java.util.List;
 
-
 /**
  * Implementación genérica de conjuntos finitos mediante LinkedHashSet.
  * Las operaciones no modifican los conjuntos originales.
